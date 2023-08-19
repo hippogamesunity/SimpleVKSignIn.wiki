@@ -102,3 +102,4 @@ The asset provides VK (Vkontakte) sign-in with OAuth 2.0 for Android, iOS, Windo
 
 ### Links
 * [VK Developers](https://dev.vk.com/ru)
+* [VK Community](https://vk.com/signinunity)
