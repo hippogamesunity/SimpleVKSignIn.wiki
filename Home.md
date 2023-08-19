@@ -8,7 +8,7 @@ The asset provides VK (Vkontakte) sign-in with OAuth 2.0 for Android, iOS, Windo
 * More security for client-server apps (get an access token on a client, get all user data on a server to avoid **tampering**)
 
 ### Alternatives
-* [Native VK SDK](https://dev.vk.com/ru/sdk/overview) (native, not cross-platform)
+* [VK SDK](https://dev.vk.com/ru/sdk/overview) (native, not cross-platform)
 
 ### Terminology
 * `URI` is a uniform resource identifier.
