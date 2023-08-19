@@ -93,7 +93,7 @@ The asset provides VK (Vkontakte) sign-in with OAuth 2.0 for Android, iOS, Windo
 * Deploy your own `Authorization Middleware` (for enterprise or if you don't want to depend on free public infrustructure)
 
 ### Notes
-* Don't use the default `App ID`, `Secure key` and `Custom URI Scheme` that come with the asset in production, they are for test purposes only and can be disabled/blocked
+* Don't use default `App ID`, `Secure key` and `Custom URI Scheme` that come with the asset in production, they are for test purposes only and can be disabled/blocked
 * Don't forget to leave a review on the Asset Store
 
 ### Support
