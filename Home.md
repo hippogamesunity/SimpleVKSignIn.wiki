@@ -71,7 +71,7 @@ The asset provides VK (Vkontakte) sign-in with OAuth 2.0 for Android, iOS, Windo
 
 ### Usage
 1) Check our `Example` scene and C# code of `Example.cs`
-2) Configure `Resouces/Settings.asset`
+2) Configure `Resources/Settings.asset`
 	* For **Windows, Mac and WebGL**: set `App ID` and `Secure key`
 	* For **Android, iOS, UWP**: set `Custom URI SCheme` (`Protocol`) as well
 3) Call `VKAuth.SignIn`
