@@ -85,7 +85,7 @@ The asset provides VK (Vkontakte) sign-in with OAuth 2.0 for Android, iOS, Windo
 * Create `Sign out` button if needed (call `VKAuth.SignOut`)
 * Remove debug logs in `VKAuth.Log` for production
 
-### Next steps (extend the asset by yourself):
+### Next steps (optional):
 * You can get more user fields in `RequestUserInfo` method, add them to the request URL and extend `UserInfo` class
 * Subscribe to `VKAuth.OnTokenResponse` event to get `TokenResponse` (alternatively, get it from `VKAuth.SavedAuth.TokenResponse`)
 * If you have a backend (server), send `TokenResponse` to it (to avoid tapmering user data when sending from clients to your server)
