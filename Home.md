@@ -89,7 +89,6 @@ The asset provides VK (Vkontakte) sign-in with OAuth 2.0 for Android, iOS, Windo
 * You can get more user fields in `RequestUserInfo` method, add them to the request URL and extend `UserInfo` class
 * Subscribe to `VKAuth.OnTokenResponse` event to get `TokenResponse` (alternatively, get it from `VKAuth.SavedAuth.TokenResponse`)
 * If you have a backend (server), send `TokenResponse` to it (to avoid tapmering user data when sending from clients to your server)
-* For **Standalone**, you can modify `StandaloneTemplate.html` to edit the message "Success! Please close the browser tab and return to the app."
 * Deploy your own `Authorization Middleware` (for enterprise or if you don't want to depend on free public infrustructure)
 
 ### Notes
