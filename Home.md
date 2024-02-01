@@ -66,7 +66,7 @@ The asset provides VK (Vkontakte) sign-in with OAuth 2.0 for Android, iOS, Windo
 3) Go to settings and enable `Open API`
 4) Set `Website address` as `https://hippogames.dev`
 5) Set `Base domain` as `hippogames.dev`
-6) Set `Authorized redirect URI` as `https://hippogames.dev/api/oauth/redirect`
+6) Set `Authorized redirect URI` as `https://hippogames.dev/api/oauth/redirect` (add a new address)
 4) Copy `App ID` and `Secure key`
 
 ### Usage
