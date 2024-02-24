@@ -48,7 +48,7 @@ The asset provides VK (Vkontakte) sign-in with OAuth 2.0 for Android, iOS, Windo
 * `redirect` is called by VK `Authorization Endpoint` with `state` and `code` after users perform sign-in
 * `getcode` should be called from Standalone platforms (Windows and Mac) and WebGL to obtain `code`
 
-### Can I trust to Authorization Middleware? Is it secure to use a 3rd party service?
+### Can I trust Authorization Middleware? Is it secure to use a 3rd party service?
 * `Authorization Middleware` can't exchange `code` for `access token` without knowing `Secure key`. Only the app itself can exchange `code` for `access token`.
 * You can implement your own trusted  `Authorization Middleware`. Feel free to request source code (ASP.NET).
 * You can hire me to setup your own trusted `Authorization Middleware` (ASP.NET web-hosting required).
