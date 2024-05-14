@@ -89,7 +89,7 @@ The asset provides VK (Vkontakte) sign-in with OAuth 2.0 for Android, iOS, Windo
 * You can get more user fields in `RequestUserInfo` method, add them to the request URL and extend `UserInfo` class
 * Subscribe to `VKAuth.OnTokenResponse` event to get `TokenResponse` (alternatively, get it from `VKAuth.SavedAuth.TokenResponse`)
 * If you have a backend (server), send `TokenResponse` to it (to avoid tapmering user data when sending from clients to your server)
-* Deploy your own `Authorization Middleware` (for enterprise or if you don't want to depend on free public infrustructure)
+* It's recommended to deploy your own trusted `Authorization Middleware` to handle sensitive data. Please refer to [Authorization Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware) article.
 
 ### Notes
 * Don't use default `App ID`, `Secure key` and `Custom URI Scheme` that come with the asset in production, they are for test purposes only and can be disabled/blocked
