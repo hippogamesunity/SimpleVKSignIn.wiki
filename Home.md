@@ -61,7 +61,7 @@ The asset provides VK (Vkontakte) sign-in with OAuth 2.0 for Android, iOS, Windo
 * For **Universal Windows Platform**: navigate to `Player Settings > Publishing Settings` and set `Protocol` (it **MUST** contain a period symbol, for example `simple.oauth`), then enable `InternetClient` in `Capabilities`.
 
 ### Setup steps
-1) Visit https://dev.vk.com/ru
+1) Visit [VK Developers](https://vk.com/apps?act=manage)
 2) Create a new `Standalone app`
 3) Go to settings and enable `Open API`
 4) Set `Website address` as `https://hippogames.dev`
